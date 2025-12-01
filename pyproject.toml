@@ -2,7 +2,7 @@
 packages = ["image_gen_mcp"]
 
 [project]
-name = "image-gen-mcp"
+name = "iflow-mcp_image-gen-mcp"
 version = "0.1.0"
 description = "An MCP (Model Context Protocol) server that integrates with OpenAI's gpt-image-1 model for text-to-image generation services"
 readme = "README.md"
